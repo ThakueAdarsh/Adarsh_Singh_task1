@@ -1,0 +1,1 @@
+# Task 1 Project\n\nBackend: Express + MongoDB\nFrontend: React + Vite\n
